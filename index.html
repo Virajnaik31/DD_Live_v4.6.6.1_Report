@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DealsDray Live Release 4.6.6.1 Test Summary</title>
+  <style>
+    :root { color-scheme: light dark; --muted: light-dark(#536174,#aab9cb); --border: light-dark(#dce4ee,#314058); --panel: light-dark(#f4f7fb,#1b2637); --accent: light-dark(#006b59,#64e2ba); }
+    body { margin: 0; background: Canvas; color: CanvasText; font: 16px/1.5 system-ui,sans-serif; }
+    main { max-width: 1040px; margin: 4rem auto; padding: 0 1.25rem; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.1; letter-spacing: -.04em; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .release { margin: 0 0 .5rem; color: var(--muted); }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .75rem; margin: 1.5rem 0; }
+    .metric { margin: 0; padding: .85rem 1rem; background: var(--panel); border: 1px solid var(--border); border-radius: .5rem; }
+    dt { color: var(--muted); }
+    dd { margin: .15rem 0 0; font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .pass-rate { color: var(--accent); font-weight: 700; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 580px; font-variant-numeric: tabular-nums; }
+    th, td { border-bottom: 1px solid var(--border); padding: .65rem .7rem; text-align: right; }
+    th:first-child { text-align: left; }
+    tfoot { font-weight: 750; background: var(--panel); }
+    @media (max-width: 640px) { main { margin: 2rem auto; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="release">DealsDray Live Release 4.6.6.1</p>
+    <h1>Test results</h1>
+  </header>
+  <dl class="metrics" aria-label="Release totals">
+    <div class="metric"><dt>Reported cases</dt><dd>510</dd></div>
+    <div class="metric"><dt>Pass rate</dt><dd class="pass-rate">89.6%</dd></div>
+    <div class="metric"><dt>Passed</dt><dd>457</dd></div>
+    <div class="metric"><dt>Failed</dt><dd>24</dd></div>
+    <div class="metric"><dt>Skipped</dt><dd>21</dd></div>
+    <div class="metric"><dt>Blocked</dt><dd>8</dd></div>
+  </dl>
+  <h2 id="module-heading">Results by module</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="module-heading">
+    <table aria-labelledby="module-heading">
+      <thead><tr><th scope="col">Module</th><th scope="col">Passed</th><th scope="col">Failed</th><th scope="col">Skipped</th><th scope="col">Blocked</th><th scope="col">Total</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">CMT</th><td>98</td><td>16</td><td>2</td><td>0</td><td>116</td></tr>
+        <tr><th scope="row">Order Fulfilment</th><td>155</td><td>3</td><td>16</td><td>3</td><td>177</td></tr>
+        <tr><th scope="row">Fulfilment Checklist</th><td>43</td><td>0</td><td>0</td><td>0</td><td>43</td></tr>
+        <tr><th scope="row">Self Pickup</th><td>10</td><td>0</td><td>0</td><td>0</td><td>10</td></tr>
+        <tr><th scope="row">Super Admin</th><td>151</td><td>5</td><td>3</td><td>5</td><td>164</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total</th><td>457</td><td>24</td><td>21</td><td>8</td><td>510</td></tr></tfoot>
+    </table>
+  </div>
+</main>
+</body>
+</html>
